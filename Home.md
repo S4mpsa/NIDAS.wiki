@@ -25,4 +25,4 @@ For detailed descriptions of different modules and installation instructions, se
 
 ## Requirements
 
-## Developers
+## Contributions
