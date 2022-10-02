@@ -2,7 +2,7 @@
 
 **NIDAS**, formally Networked Information Display & Automation Software, is an OpenComputers software package that allows the monitoring and automation of machines. NIDAS is built to be easy to use for the end user, which is achieved using a graphical user interface, requiring no knowledge of Lua or modifying the code in any way.
 
-![image](https://user-images.githubusercontent.com/69092953/193477325-4ed53205-7edb-4151-aff8-e18f8be3856e.png)
+![image](https://user-images.githubusercontent.com/69092953/193477405-d7a3cff5-0f42-4db4-b891-f8ce4e5eabce.png)
 
 NIDAS uses the OpenGlasses mod to display information on a players HUD, along with more traditional OpenComputers screens. It supports custom colors, most screen resolutions and is lightweight on the server.
 
