@@ -22,3 +22,7 @@ Technical features include:
 * Fully shader-compatible!
 
 For detailed descriptions of different modules and installation instructions, see their respective pages.
+
+## Requirements
+
+## Developers
