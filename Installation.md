@@ -1,1 +1,3 @@
-WIP
+## First-time setup
+
+## Updates
