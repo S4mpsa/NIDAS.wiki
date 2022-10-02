@@ -1,4 +1,6 @@
-## First-time setup
+## OpenComputers setup
+
+## Downloading NIDAS
 
 ## Updates
 
