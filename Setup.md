@@ -32,4 +32,6 @@
 
 ## Updates
 
+The NIDAS version at the bottom-right corner will show if a new update is available. Clicking it will automatically download and install it.
+
 ## Configuration
