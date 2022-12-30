@@ -5,7 +5,8 @@
     ```
 
 ## Hardware requirements
-    AR glasses requires tier 3 components, so support is only provided for tier 3 components. You can try running it with lower tiered hardware, but there's no guarantees *anything* will work.
+    AR glasses requires tier 3 components, so support is only provided for tier 3 components.
+    You can try running it with lower tiered hardware, but there's no guarantees *anything* will work.
     Both the local servers and the main server can run on in a T3 computer case, but server racks are suggested for extra component capacity.
 * Internet card
     * Important for the installation and update of NIDAS.
