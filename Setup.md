@@ -9,7 +9,6 @@
     Both the local servers and the main server can run on in a T3 computer case, but server racks are suggested for extra component capacity.
 * Internet card
     * Important for the installation and update of NIDAS.
-    * Is also used on the toolbar overlay to get the current real world time.
 * Tier 2 wireless network card
     * Is used for communication between different servers on the system.
 * Memory sticks
