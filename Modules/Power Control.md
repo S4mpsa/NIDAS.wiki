@@ -9,7 +9,7 @@ Supported buffers:
 ## OC Hardware Requirements
 * Adapter
 * Redstone I/O
-* The other [NIDAS hardware requirements](../Setup.md)
+* The other [NIDAS hardware requirements](https://github.com/S4mpsa/NIDAS/wiki/Setup)
 
 ## Setup
 * Place the adapter on the power buffer
