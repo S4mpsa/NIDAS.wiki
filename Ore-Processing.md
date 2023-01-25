@@ -144,6 +144,9 @@ Now that the physical setup is complete, we can shift our focus back to the comp
 15. Click on the module again and click "Configure".
 16. Set the orientation setting to the cardinal direction you determined back in step 4.
 17. Set the Transposer addresses. Look at the WAILA output of the Transposers to know which one is which. No, you don't have to type it out. 1 is left, 2 is right.
+
+**Until Further Notice: Enable "Legacy Mode".**
+
 18. Click on "Save Configuration", then "Settings".
 19. Enable autorun and click "Save Configuration".
 20. Click on "Save" at the bottom left, then "Reboot".
@@ -177,7 +180,8 @@ Anywho:
 
 2. Click on the text box beside "Filter Name", backspace out the text "None", and type out the name of the ore you want filtered. Ensure it's typed exactly as it's named. Press enter once done.
 3. Click on the text box beside "Filter Output" and type the output number you want. Press enter once done.
-4. Once you enter something in both text boxes, they will return to saying "None" and a "Save Filter" button will appear in the top right. Click it.
+4. If Legacy Mode is on, click on the text box beside "Damage Value" and type the ore's damage value. Press enter once done. You can find an ore's damage value by ensuring that item IDs are turned on in NEI settings and looking at the number after the colon at the end ([name] [id]:[damage]).
+5. Once you enter something in all text boxes, they will return to saying "None" and a "Save Filter" button will appear in the top right. Click it.
 
 ![GUI add filter pane with newly added filter](https://user-images.githubusercontent.com/6663834/213038839-fd69baa7-fc16-45aa-a86b-570c3ee7abaa.png)
 
