@@ -97,7 +97,7 @@ The brackets with numbers denote a chest and its assigned output.
 
 So:
 
-4. Determine which orientation your setup will be in. To do this, stand in front of the setup where you see all but output chests 1 and 6, then look at your minimap or F3 menu to see what direction you are facing. Take note of this.
+4. Determine which orientation your setup will be in. If you have all of your chests facing the same direction like in the example images, take note of what cardinal direction they are facing (in F3 or the minimap). Otherwise, just choose a cardinal direction and ensure that the transposers are inline perpendicular to the chosen direction. Take note of it.
 5. Refer to the output chart image above to see what output each chest will be assigned.
 6. Connect pipes, etc. to each output chest and ensure they are configured for fast, stackwise item extraction.
 
@@ -177,6 +177,7 @@ Anywho:
 1. With the GUI open, click the "Add Filter" button on the top right.
 
 ![GUI add filter pane](https://user-images.githubusercontent.com/6663834/213038135-ae0cd4ea-9611-4376-a03d-da52edc545fd.png)
+_See that "None" at the top right? Yeah, that's the glue. Apologies._
 
 2. Click on the text box beside "Filter Name", backspace out the text "None", and type out the name of the ore you want filtered. Ensure it's typed exactly as it's named. Press enter once done.
 3. Click on the text box beside "Filter Output" and type the output number you want. Press enter once done.
@@ -212,17 +213,17 @@ Now, the oreFilters file is just a Lua table, and its format looks a bit like th
         {
             name = "[your ore here]",
             filter = [filter number],
-            damage = -1
+            damage = [ore's damage value; -1 if legacy mode is off]
         },
         {
             name = "[your ore here]",
             filter = [filter number],
-            damage = -1
+            damage = [ore's damage value; -1 if legacy mode is off]
         },
         {
             name = "[your ore here]",
             filter = [filter number],
-            damage = -1
+            damage = [ore's damage value; -1 if legacy mode is off]
         }
     }
 
