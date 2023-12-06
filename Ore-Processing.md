@@ -67,7 +67,7 @@ _Labels are as such:
 [1] Conveyor set to export, disable on redstone;
 [2] Machine Controller Cover set to disable on redstone;
 [3] Item Detector Cover set to inverted, item threshold 1;
-[4] Conveyor set to export;
+[4] Conveyor set to import;
 Conveyors should preferably be EV._
 
 Don't connect your ore flow to the input chest just yet.
