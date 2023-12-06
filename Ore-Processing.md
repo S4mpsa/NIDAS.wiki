@@ -64,7 +64,7 @@ The chest in the middle is going to be the system's input, or "working inventory
 ![labeled recycling prioritizer](https://user-images.githubusercontent.com/6663834/212789518-58c9cb8a-d15f-4a77-af39-bd51ab8ef3b2.png)
 
 _Labels are as such:
-[1] Conveyor set to export, disable on redstone;
+[1] Conveyor set to import, disable on redstone;
 [2] Machine Controller Cover set to disable on redstone;
 [3] Item Detector Cover set to inverted, item threshold 1;
 [4] Conveyor set to import;
